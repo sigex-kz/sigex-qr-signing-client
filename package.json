@@ -1,6 +1,6 @@
 {
   "name": "sigex-qr-signing-client",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "description": "Клиент для работы с API сервиса SIGEX для подписания электронных документов ЭЦП через QR с помощью eGov mobile (aka QR подписание)",
   "author": "sigex-kz",
   "repository": {
@@ -33,6 +33,6 @@
     "build": "npm run lint && npm run ts-check && npm run build-docs",
     "build-docs": "jsdoc sigex-qr-signing-client.js -t ./node_modules/docdash/ -d docs/api && cp sigex-qr-signing-client.js docs/js/",
     "lint": "eslint .",
-    "ts-check": "tsc --allowJs --checkJs --noEmit --target es6 --moduleResolution node sigex-qr-signing-client.*"
+    "ts-check": "tsc --allowJs --checkJs --noEmit --strict false --target es6 --moduleResolution nodenext --module nodenext sigex-qr-signing-client.*"
   }
 }
